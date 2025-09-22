@@ -1,0 +1,11 @@
+name: main
+on: [push]
+jobs: 
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: action/checkout@v2
+
+      - name: print text from file index
+        run: cat dist/index.js
