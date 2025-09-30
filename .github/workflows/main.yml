@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: action/checkout@v2
+        uses: action/checkout@v4
 
       - name: print text from file index
         run: cat dist/index.js
